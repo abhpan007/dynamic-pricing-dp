@@ -1,0 +1,123 @@
+{
+  "q1_expected_discounted_profit": 41909.748481378054,
+  "q2_results": [
+    {
+      "cap": 5,
+      "expected_discounted_profit": 41909.748481378054
+    },
+    {
+      "cap": 6,
+      "expected_discounted_profit": 42039.023597501895
+    },
+    {
+      "cap": 7,
+      "expected_discounted_profit": 42117.95201316553
+    },
+    {
+      "cap": 8,
+      "expected_discounted_profit": 42157.76852084706
+    },
+    {
+      "cap": 9,
+      "expected_discounted_profit": 42171.34699809325
+    },
+    {
+      "cap": 10,
+      "expected_discounted_profit": 42169.2377006627
+    },
+    {
+      "cap": 11,
+      "expected_discounted_profit": 42158.8599291949
+    },
+    {
+      "cap": 12,
+      "expected_discounted_profit": 42144.90621251132
+    },
+    {
+      "cap": 13,
+      "expected_discounted_profit": 42130.126830759655
+    },
+    {
+      "cap": 14,
+      "expected_discounted_profit": 42115.880801652704
+    },
+    {
+      "cap": 15,
+      "expected_discounted_profit": 42102.77567435042
+    },
+    {
+      "cap": 16,
+      "expected_discounted_profit": 42091.038157479285
+    },
+    {
+      "cap": 17,
+      "expected_discounted_profit": 42080.720016680585
+    },
+    {
+      "cap": 18,
+      "expected_discounted_profit": 42071.78470786858
+    },
+    {
+      "cap": 19,
+      "expected_discounted_profit": 42064.145755202415
+    },
+    {
+      "cap": 20,
+      "expected_discounted_profit": 42057.6931782039
+    }
+  ],
+  "q2_best_cap": 9,
+  "q2_best_expected_discounted_profit": 42171.34699809325,
+  "q3_expected_discounted_profit": 42177.136612522336,
+  "q4_sensitivity": [
+    {
+      "multiplier": 0.9,
+      "expected_discounted_profit": 41427.17078956215
+    },
+    {
+      "multiplier": 0.95,
+      "expected_discounted_profit": 41814.25733619278
+    },
+    {
+      "multiplier": 1.0,
+      "expected_discounted_profit": 42171.34699809325
+    },
+    {
+      "multiplier": 1.05,
+      "expected_discounted_profit": 42482.56811713247
+    },
+    {
+      "multiplier": 1.1,
+      "expected_discounted_profit": 42732.67518767516
+    }
+  ],
+  "q5_nonseasonal_profit": 42171.34699809325,
+  "q5_seasonal_profit": 41861.48731754122,
+  "q6_baseline_policy": {
+    "sim_mean_discounted_profit": 42176.03518296519,
+    "sim_std_discounted_profit": 901.1648039653785,
+    "sim_p05_profit": 40676.380154763945,
+    "sim_p95_profit": 43656.089241769114,
+    "overbook_frequency": 0.8422,
+    "kicked_frequency": 0.72705,
+    "avg_kicked_passengers": 2.35905,
+    "avg_overbooking_cost": 1041.77625,
+    "std_overbooking_cost": 868.2369859007031
+  },
+  "q6_no_sale_policy": {
+    "sim_mean_discounted_profit": 42183.461665624796,
+    "sim_std_discounted_profit": 908.7841195558874,
+    "sim_p05_profit": 40671.25303724978,
+    "sim_p95_profit": 43673.06264998339,
+    "overbook_frequency": 0.85345,
+    "kicked_frequency": 0.75105,
+    "avg_kicked_passengers": 2.5109,
+    "avg_overbooking_cost": 1109.9675,
+    "std_overbooking_cost": 886.6037510882468
+  },
+  "files": {
+    "report_markdown": "/Users/abhipandya/Desktop/Desktop/School/Spring 2026/RM294/Project 2/outputs/project2_report.md",
+    "report_pdf": "/Users/abhipandya/Desktop/Desktop/School/Spring 2026/RM294/Project 2/outputs/project2_report.pdf",
+    "plots_dir": "/Users/abhipandya/Desktop/Desktop/School/Spring 2026/RM294/Project 2/outputs/plots"
+  }
+}
